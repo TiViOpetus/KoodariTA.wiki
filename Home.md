@@ -29,3 +29,7 @@ Lisäksi asennettiin selaimia:
 ![1TaskBarIcons](https://user-images.githubusercontent.com/24242044/186353868-c9b905b6-faed-4aa7-b0e2-b6a1ae11c425.png)
 
 ![Venv activation](https://github.com/TiViOpetus/KoodariTA/blob/main/docs/pictures/2.VenvActivation.png)
+
+> :bulb: Kätevä tapa...
+
+:warning:
