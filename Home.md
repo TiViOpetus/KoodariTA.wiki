@@ -24,12 +24,36 @@ Python 3.9.13 | Pyhton tulkki ja kehitystyökalut | [https://www.python.org/down
 
 Lisäksi asennettiin selaimia:
 * Google Chrome
-* Mozilla FireFox
+* Mozilla Firefox
 
-![1TaskBarIcons](https://user-images.githubusercontent.com/24242044/186353868-c9b905b6-faed-4aa7-b0e2-b6a1ae11c425.png)
+## VisualStudio Code
 
-![Venv activation](https://github.com/TiViOpetus/KoodariTA/blob/main/docs/pictures/2.VenvActivation.png)
+Python-sovelluksia rakennettaessa kannattaa luoda virtuaaliympäristö, jolloin sovelluksella on oma erillinen Python-tulkki ja siihen liittyvät kirjastot. Virtuaaliympäristö luodaan komennolla: `python -m venv venv`.
 
-> :bulb: Kätevä tapa...
+```python
+# MAIN APPLICATION 
 
-:warning:
+# Ask user name
+firstName = 'Mika'
+likeCats = input('Pidätkö kissoista? (k/e)')
+print('Morjensta', firstName)
+
+if likeCats == 'k':
+    print('Olet kissaihminen')
+
+def nameLength(name):
+    """Calculates length of the name
+
+    Args:
+        name (str): name of the person
+
+    Returns:
+        int: length of the name 
+    """
+    length = len(name)
+    return length
+
+# Calculate name lenght
+length = nameLength(firstName)
+print(firstName, 'sanassa on', length, 'kirjainta')
+```
